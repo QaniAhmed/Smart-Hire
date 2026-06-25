@@ -2,7 +2,11 @@
 
 Smart-Hire is an MVP recruitment system that helps organize and manage CVs in one place instead of handling them through scattered emails.
 
----
+
+## 🌐 Live Demo
+
+🔗 Live Website: https://smart-hire-ifyc.onrender.com
+
 
 ## 🚀 Idea
 
@@ -10,7 +14,7 @@ HR teams receive many CVs daily via email, making manual sorting and tracking in
 
 Smart-Hire transforms this into a simple structured dashboard.
 
----
+
 
 ## ✨ Features
 
@@ -22,7 +26,7 @@ Smart-Hire transforms this into a simple structured dashboard.
 - Accept or reject candidates
 - Send automated rejection messages
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -30,7 +34,6 @@ Smart-Hire transforms this into a simple structured dashboard.
 - JavaScript
 - CSS
 
----
 
 ## 🎯 Purpose
 
